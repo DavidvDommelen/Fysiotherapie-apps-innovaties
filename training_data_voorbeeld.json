@@ -1,0 +1,51 @@
+[
+    {
+        "datum": "2024-12-20",
+        "tijd": "09:30:00",
+        "linker_arm_herhalingen": 8,
+        "rechter_arm_herhalingen": 7,
+        "totaal_herhalingen": 15
+    },
+    {
+        "datum": "2024-12-22",
+        "tijd": "10:15:30",
+        "linker_arm_herhalingen": 10,
+        "rechter_arm_herhalingen": 9,
+        "totaal_herhalingen": 19
+    },
+    {
+        "datum": "2024-12-23",
+        "tijd": "14:20:15",
+        "linker_arm_herhalingen": 12,
+        "rechter_arm_herhalingen": 11,
+        "totaal_herhalingen": 23
+    },
+    {
+        "datum": "2024-12-25",
+        "tijd": "11:00:00",
+        "linker_arm_herhalingen": 11,
+        "rechter_arm_herhalingen": 10,
+        "totaal_herhalingen": 21
+    },
+    {
+        "datum": "2024-12-26",
+        "tijd": "15:45:22",
+        "linker_arm_herhalingen": 14,
+        "rechter_arm_herhalingen": 13,
+        "totaal_herhalingen": 27
+    },
+    {
+        "datum": "2024-12-27",
+        "tijd": "09:10:05",
+        "linker_arm_herhalingen": 15,
+        "rechter_arm_herhalingen": 14,
+        "totaal_herhalingen": 29
+    },
+    {
+        "datum": "2024-12-28",
+        "tijd": "10:30:45",
+        "linker_arm_herhalingen": 16,
+        "rechter_arm_herhalingen": 15,
+        "totaal_herhalingen": 31
+    }
+]
